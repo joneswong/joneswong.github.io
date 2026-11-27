@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-basics-of-diffusion-models",
+        },{id: "post-linear-algebra-for-measuring-change",
+        
+          title: "Linear algebra for measuring change",
+        
+        description: "Notes on linear algebra preliminaries, backpropagation, and natural gradient.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/linear-algebra-for-measuring-change/";
+          
+        },
+      },{id: "post-basics-of-diffusion-models",
         
           title: "Basics of Diffusion Models",
         
